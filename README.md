@@ -12,4 +12,6 @@
 
 纯静态 HTML / CSS / JavaScript，无构建依赖、无后端、无外部字体或运行时请求。美术为生成的独立背景与透明精灵图；HUD、声呐、交互和游戏逻辑实时渲染。
 
+[打开网页版直接玩](https://yesiqianye.github.io/echo-salvage-/)。
+
 本地运行：在本目录运行 `python3 -m http.server 8765`，打开 http://localhost:8765/ 。
